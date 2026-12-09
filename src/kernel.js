@@ -668,7 +668,7 @@ async function kernel_main() {
 	
 	
 
-    notify('Jailbroken !! By Aladin F. Toel');
+    notify('Jailbroken !! By Axl Computer');
 
     await post_jailbreak();
   }
